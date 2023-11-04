@@ -6,7 +6,7 @@ This is an API contract that defines:
 * What data should the API return to consumers, and when
 * What does the API communicate when it is used incorrectly (or something goes wrong)
 
-If you intend to interact with our application via API, please get familiar with the following contact. 
+If you intend to interact with our application via API, please familiarize yourself with the following contact. 
 
 ## Get Feather
 
