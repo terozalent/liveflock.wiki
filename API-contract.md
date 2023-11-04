@@ -1,5 +1,13 @@
 # API contract
 
+This is an API contract that defines:
+* How should API consumers interact with the API
+* What data do consumers need to send in various scenarios
+* What data should the API return to consumers, and when
+* What does the API communicate when it is used incorrectly (or something goes wrong)
+
+If you intend to interact with our application via API, please get familiar with the following contact. 
+
 ## Get Feather
 
 **Request**
