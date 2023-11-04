@@ -1,6 +1,6 @@
 # API contract
 
-## Get Feathers
+## Get Feather
 
 **Request**
 - URI: `/feathers/{id}`
