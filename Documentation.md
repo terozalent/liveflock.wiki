@@ -1,4 +1,4 @@
-# Documentation
+# API contract
 
 This is an API contract that defines:
 * How should API consumers interact with the API
