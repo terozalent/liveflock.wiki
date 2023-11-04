@@ -2,13 +2,14 @@
 
 ## Get Feathers
 
-### Request
+**Request**
 - URI: `/feathers/{id}`
 - HTTP Verb: `GET`
 - Body: `None`
 
-### Response:
-#### HTTP Status:
+**Response:**
+
+HTTP Status:
 
 `200 OK` if the user is authorized and the Feather was successfully retrieved
 
@@ -16,9 +17,9 @@
 
 `404 NOT FOUND` if the user is authenticated and authorized but the Feather cannot be found
 
-#### Response Body Type: `JSON`
+Response Body Type: `JSON`
 
-#### Example Response Body:
+Example Response Body:
 ```json
 {
   "id": 99,
