@@ -83,7 +83,7 @@ HTTP Status:
 
 Response Body Type: `JSON`
 
-Example Response Body (201 OK):
+Example Response Body (201 CREATED):
 ```json
 {
   "id": 99,
