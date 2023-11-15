@@ -75,7 +75,7 @@ Example Response Body (404 NOT FOUND):
 
 HTTP Status:
 
-`200 OK` if the user is authorized and the Feather was successfully created
+`201 CREATED` if the user is authorized and the Feather was successfully created
 
 `402 BAD REQUEST` if the user is authenticated and authorized but the Feather cannot be created due to invalid request data or missing required fields
 
