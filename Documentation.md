@@ -77,7 +77,7 @@ HTTP Status:
 
 `201 CREATED` if the user is authorized and the Feather was successfully created
 
-`402 BAD REQUEST` if the user is authenticated and authorized but the Feather cannot be created due to invalid request data or missing required fields
+`402 BAD REQUEST` if the user is authenticated and authorized, but the Feather cannot be created due to invalid request data or missing required fields
 
 `403 UNAUTHORIZED` if the user is unauthenticated or unauthorized
 
@@ -133,11 +133,11 @@ HTTP Status:
 
 `200 OK` if the user is authorized and the Feather was successfully updated
 
-`402 BAD REQUEST` if the user is authenticated and authorized but the Feather cannot be updated due to invalid request data or missing required fields
+`402 BAD REQUEST` if the user is authenticated and authorized, but the Feather cannot be updated due to invalid request data or missing required fields
 
 `403 UNAUTHORIZED` if the user is unauthenticated or unauthorized
 
-`404 NOT FOUND` if the user is authenticated and authorized but the Feather cannot be found
+`404 NOT FOUND` if the user is authenticated and authorized, but the Feather cannot be found
 
 Response Body Type: `JSON`
 
@@ -198,7 +198,7 @@ HTTP Status:
 
 `403 UNAUTHORIZED` if the user is unauthenticated or unauthorized
 
-`404 NOT FOUND` if the user is authenticated and authorized but the Feather cannot be found
+`404 NOT FOUND` if the user is authenticated and authorized, but the Feather cannot be found
 
 Response Body Type: `JSON`
 
