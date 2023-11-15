@@ -21,9 +21,9 @@ HTTP Status:
 
 `200 OK` if the user is authorized and the Feather was successfully retrieved
 
-`403 UNAUTHORIZED` if the user is unauthenticated or unauthorized
+`401 UNAUTHORIZED` if the user is unauthenticated or unauthorized
 
-`404 NOT FOUND` if the user is authenticated and authorized but the Feather cannot be found
+`404 NOT FOUND` if the user is authenticated and authorized, but the Feather cannot be found
 
 Response Body Type: `JSON`
 
@@ -83,7 +83,7 @@ HTTP Status:
 
 Response Body Type: `JSON`
 
-Example Response Body (200 OK):
+Example Response Body (201 OK):
 ```json
 {
   "id": 99,
